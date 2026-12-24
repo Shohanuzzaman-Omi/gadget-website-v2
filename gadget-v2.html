@@ -1,0 +1,169 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TechBazar — Gadget & Electronics Shop (Demo)</title>
+<meta name="description" content="Laptop, phone, headphone, smartwatch ও gadget — সেরা দামে, COD ও WhatsApp order.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif;background:#f2f4f8;color:#17233b;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}button{font:inherit;cursor:pointer;min-height:44px}
+.topbar{background:#0b2a5b;color:#fff;font-size:13px}.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding:7px 16px;flex-wrap:wrap}
+.wrap{max-width:1280px;margin:auto;padding:0 16px}
+header{background:#fff;position:sticky;top:0;z-index:50;box-shadow:0 2px 14px rgba(10,30,70,.08)}
+.head{display:flex;align-items:center;gap:18px;padding:14px 16px}
+.logo{font-size:28px;font-weight:900;color:#0b2a5b;white-space:nowrap}.logo span{color:#f97316}
+.search{flex:1;display:flex;border:2px solid #f97316;border-radius:10px;overflow:hidden;background:#fff}
+.search input{flex:1;border:0;padding:12px 14px;font-size:16px;outline:0;min-width:0}
+.search button{background:#f97316;color:#fff;border:0;padding:0 22px;font-weight:800}
+.headbtn{background:#eef4ff;border:1px solid #d7e5ff;border-radius:10px;padding:9px 14px;font-weight:700;white-space:nowrap}
+.count{background:#e11d48;color:#fff;border-radius:999px;padding:1px 7px;font-size:12px;margin-left:5px}
+nav{background:#123a7d;color:#fff}nav .wrap{display:flex;gap:4px;overflow-x:auto;padding:0 16px}
+nav button{background:none;border:0;color:#fff;padding:12px 14px;font-weight:700;white-space:nowrap}nav button:hover,nav button.on{background:#f97316}
+.hero{display:grid;grid-template-columns:250px 1fr 280px;gap:16px;margin:18px auto}
+.side,.promo{background:#fff;border-radius:14px;box-shadow:0 2px 10px rgba(10,30,70,.06)}
+.side{padding:10px}.side h3{margin:6px 10px 10px;color:#0b2a5b}
+.side button{display:flex;justify-content:space-between;width:100%;background:none;border:0;border-bottom:1px solid #eef1f6;padding:11px 10px;text-align:left;font-weight:600}
+.side button:hover{color:#f97316;background:#fff7ed}
+.banner{border-radius:16px;overflow:hidden;background:linear-gradient(120deg,#0b2a5b,#155eaa 60%,#f97316);color:#fff;display:grid;grid-template-columns:1.2fr .8fr;min-height:300px}
+.banner div{padding:34px}.banner h1{font-size:clamp(28px,4vw,46px);line-height:1.12;margin:8px 0}.banner p{opacity:.92}
+.badge{display:inline-block;background:#f97316;padding:5px 12px;border-radius:999px;font-weight:800;font-size:13px}
+.banner img{height:100%;width:100%;object-fit:cover}
+.cta{background:#f97316;color:#fff;border:0;border-radius:10px;padding:13px 22px;font-weight:900}
+.promo{padding:18px;display:grid;gap:14px;align-content:start}.promo b{color:#0b2a5b}.promo small{color:#64748b;display:block;margin-top:3px}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:6px auto 22px}
+.strip div{background:#fff;border-radius:12px;padding:16px;text-align:center;font-weight:800;color:#0b2a5b;box-shadow:0 2px 8px rgba(10,30,70,.05)}
+.strip span{display:block;font-size:24px;margin-bottom:5px}
+.sec{margin:26px auto}.sec-head{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap}
+.sec h2{margin:0;color:#0b2a5b;font-size:28px}.sec p{color:#64748b;margin:6px 0 0}
+select{font:inherit;padding:11px;border:1px solid #cbd5e1;border-radius:9px;background:#fff;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+.card{background:#fff;border-radius:14px;overflow:hidden;border:1px solid #e6ebf2;transition:.2s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(10,30,70,.13)}
+.card .img{position:relative}.card .img img{height:210px;width:100%;object-fit:cover}
+.off{position:absolute;top:10px;left:10px;background:#e11d48;color:#fff;font-weight:900;padding:4px 9px;border-radius:7px;font-size:13px}
+.card .body{padding:14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.cat{font-size:12px;color:#f97316;font-weight:900;text-transform:uppercase}.card h3{margin:0;font-size:17px;line-height:1.35}
+.spec{color:#64748b;font-size:13px}.stock{font-size:13px;font-weight:800;color:#15803d}.stock.low{color:#d97706}
+.price{margin-top:auto}.price b{font-size:21px;color:#0b2a5b}.price s{color:#94a3b8;margin-left:7px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.add{background:#0b2a5b;color:#fff;border:0;border-radius:9px;font-weight:800}.buy{background:#f97316;color:#fff;border:0;border-radius:9px;font-weight:900}
+.offer{background:linear-gradient(120deg,#fff7ed,#ffedd5);border:1px solid #fed7aa;border-radius:16px;padding:24px;display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
+.timer{font-size:28px;font-weight:900;color:#c2410c}
+.brands{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.brands div{background:#fff;border:1px solid #e6ebf2;border-radius:12px;padding:18px;text-align:center;font-weight:900;color:#334155}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.rev{background:#fff;border-radius:14px;padding:20px}.rev .stars{color:#f59e0b}
+details{background:#fff;border-radius:12px;padding:16px 18px;margin:10px 0}summary{font-weight:800;cursor:pointer}
+footer{background:#0b1f42;color:#dbeafe;margin-top:36px}.foot{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:22px;padding:34px 16px}.foot h4{color:#fff}.foot p,.foot a{display:block;color:#bfdbfe;margin:7px 0;font-size:14px}
+.demo{background:#111827;color:#fbbf24;text-align:center;padding:9px;font-weight:800;font-size:13px}
+.drawer{position:fixed;inset:0;background:rgba(2,6,23,.55);z-index:90;display:none}.drawer.open{display:block}
+.panel{position:absolute;right:0;top:0;height:100%;width:min(430px,94vw);background:#fff;overflow:auto;padding:20px}
+.panel h2{margin-top:0;color:#0b2a5b}.item{display:grid;grid-template-columns:64px 1fr auto;gap:10px;align-items:center;border-bottom:1px solid #eef1f6;padding:12px 0}
+.item img{width:64px;height:64px;object-fit:cover;border-radius:9px}.qty{display:flex;gap:6px;align-items:center}.qty button{width:34px;min-height:34px;border:1px solid #cbd5e1;background:#fff;border-radius:8px;font-weight:900}
+.form{display:grid;gap:11px;margin-top:16px}.form input,.form textarea,.form select{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:9px;font-size:16px;font:inherit}
+.total{background:#f1f5f9;border-radius:12px;padding:14px;line-height:1.9}.total b{float:right}
+.wa{background:#16a34a;color:#fff;border:0;border-radius:10px;padding:14px;font-weight:900;width:100%}
+.close{float:right;background:#fee2e2;border:0;border-radius:9px;padding:8px 13px;font-weight:900}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(80px);background:#0b2a5b;color:#fff;padding:13px 20px;border-radius:999px;font-weight:800;z-index:120;transition:.3s;max-width:92vw;text-align:center}.toast.show{transform:translateX(-50%)}
+.sticky{display:none}
+@media(max-width:980px){.hero{grid-template-columns:1fr}.side{display:none}.grid{grid-template-columns:repeat(3,1fr)}.brands{grid-template-columns:repeat(3,1fr)}.foot{grid-template-columns:1fr 1fr}}
+@media(max-width:680px){.head{flex-wrap:wrap}.logo{font-size:24px}.search{order:3;flex-basis:100%}.headbtn{padding:8px 10px}.banner{grid-template-columns:1fr}.banner img{height:210px}.banner div{padding:24px}.strip{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr 1fr;gap:10px}.card .img img{height:140px}.card h3{font-size:15px}.actions{grid-template-columns:1fr}.reviews{grid-template-columns:1fr}.brands{grid-template-columns:1fr 1fr}.foot{grid-template-columns:1fr}.topbar .right{display:none}
+.sticky{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:10px;right:10px;bottom:10px;z-index:60}.sticky button{border:0;border-radius:12px;padding:14px;font-weight:900;color:#fff;background:#0b2a5b;box-shadow:0 8px 24px rgba(0,0,0,.25)}.sticky .g{background:#16a34a}body{padding-bottom:76px}}
+@media(max-width:380px){.grid{grid-template-columns:1fr}.strip{grid-template-columns:1fr}}
+</style></head><body>
+<div class="demo">Demo website — দাম ও product নমুনা, আসল shop-এর তথ্য বসিয়ে দেওয়া যাবে</div>
+<div class="topbar"><div class="wrap"><span>সারা দেশে Cash on Delivery · অফিসিয়াল warranty</span><span class="right">Hotline: 01323-579979 · সকাল ৯টা – রাত ১০টা</span></div></div>
+<header><div class="wrap head">
+<a class="logo" href="#">Tech<span>Bazar</span></a>
+<div class="search"><input id="q" placeholder="Laptop, phone, headphone খুঁজুন…" aria-label="Search"><button onclick="render()">Search</button></div>
+<button class="headbtn" onclick="openCart()">🛒 Cart <span class="count" id="cc">0</span></button>
+<a class="headbtn" href="https://wa.me/8801323579979" target="_blank" rel="noopener">WhatsApp</a>
+</div><nav><div class="wrap" id="nav"></div></nav></header>
+<main class="wrap">
+<section class="hero">
+<aside class="side"><h3>সব Category</h3><div id="cats"></div></aside>
+<div class="banner"><div><span class="badge">মাসের অফার</span><h1>পছন্দের Gadget,<br>সেরা দামে ঘরে বসে</h1><p>Laptop, smartphone, headphone, smartwatch — অফিসিয়াল warranty, EMI সুবিধা আর Cash on Delivery।</p><button class="cta" onclick="document.getElementById('shop').scrollIntoView()">এখনই কিনুন ↓</button></div><img src="img-earbuds.jpg" alt="Wireless earbuds"></div>
+<aside class="promo">
+<div><b>🚚 দ্রুত Delivery</b><small>ঢাকায় ২৪ ঘণ্টা, ঢাকার বাইরে ২–৩ দিন</small></div>
+<div><b>🛡️ অফিসিয়াল Warranty</b><small>Brand warranty সহ invoice</small></div>
+<div><b>💳 EMI সুবিধা</b><small>নির্বাচিত bank card-এ কিস্তি</small></div>
+<div><b>↩️ সহজ Replacement</b><small>ত্রুটি থাকলে ৭ দিনে বদলি*</small></div>
+</aside></section>
+<section class="strip"><div><span>✓</span>100% Original</div><div><span>💵</span>Cash on Delivery</div><div><span>🔧</span>Service Support</div><div><span>🏷️</span>সেরা Price</div></section>
+<section class="sec" id="shop"><div class="sec-head"><div><h2>Featured Products</h2><p id="resultInfo"></p></div>
+<select id="sort" onchange="render()"><option value="">Sort: Popular</option><option value="low">দাম: কম → বেশি</option><option value="high">দাম: বেশি → কম</option><option value="off">Discount বেশি</option></select></div>
+<div class="grid" id="grid"></div></section>
+<section class="sec offer"><div><h2 style="margin:0;color:#9a3412">⚡ Flash Deal শেষ হতে বাকি</h2><p>নির্বাচিত gadget-এ সর্বোচ্চ ৩০% পর্যন্ত ছাড় (demo)</p></div><div class="timer" id="timer">--:--:--</div></section>
+<section class="sec"><h2>জনপ্রিয় Brand</h2><div class="brands" style="margin-top:16px"><div>HP</div><div>Lenovo</div><div>Samsung</div><div>Xiaomi</div><div>Anker</div><div>Logitech</div></div></section>
+<section class="sec"><h2>Customer Review <small style="font-size:14px;color:#64748b">(demo)</small></h2><div class="reviews" style="margin-top:16px">
+<div class="rev"><div class="stars">★★★★★</div><p>“Laptop অর্ডারের পরদিনই পেয়েছি, sealed pack আর warranty card ছিল।”</p><b>রাকিব, ঢাকা</b></div>
+<div class="rev"><div class="stars">★★★★★</div><p>“দাম অন্য shop থেকে কম পেয়েছি, headphone-এর sound খুব ভালো।”</p><b>তানিয়া, চট্টগ্রাম</b></div>
+<div class="rev"><div class="stars">★★★★☆</div><p>“WhatsApp-এ order করা সহজ, delivery charge আগেই জানিয়ে দিয়েছে।”</p><b>সাকিব, খুলনা</b></div>
+</div></section>
+<section class="sec"><h2>সাধারণ প্রশ্ন</h2>
+<details><summary>Delivery charge কত?</summary><p>ঢাকার ভেতরে ৳60, ঢাকার বাইরে ৳120 (demo)।</p></details>
+<details><summary>Warranty কীভাবে পাব?</summary><p>Invoice সহ brand service centre-এ warranty claim করা যাবে।</p></details>
+<details><summary>Order কীভাবে confirm হবে?</summary><p>Cart থেকে তথ্য দিয়ে WhatsApp-এ পাঠালে shop থেকে call করে confirm করা হবে। Order Google Sheet-এও রাখা যায়।</p></details>
+</section></main>
+<footer><div class="wrap foot">
+<div><div class="logo" style="color:#fff">Tech<span>Bazar</span></div><p>Gadget ও electronics-এর বিশ্বস্ত online shop (demo)।</p><p>ঢাকা, বাংলাদেশ</p></div>
+<div><h4>Shopping</h4><a href="#shop">সব Product</a><a href="#shop">Flash Deal</a><a href="#shop">নতুন Product</a></div>
+<div><h4>সাহায্য</h4><a href="#">Delivery তথ্য</a><a href="#">Warranty Policy</a><a href="#">Replacement</a></div>
+<div><h4>যোগাযোগ</h4><a href="https://wa.me/8801323579979">WhatsApp: 01323-579979</a><p>সকাল ৯টা – রাত ১০টা</p></div>
+</div></footer>
+<div class="sticky"><button onclick="openCart()">🛒 Cart (<span id="cc2">0</span>)</button><button class="g" onclick="location.href='https://wa.me/8801323579979'">WhatsApp Order</button></div>
+<div class="drawer" id="drawer"><div class="panel">
+<button class="close" onclick="closeCart()">✕ বন্ধ</button><h2>আপনার Cart</h2><div id="items"></div>
+<div class="total" id="totals"></div>
+<form class="form" onsubmit="order(event)">
+<input id="name" required placeholder="আপনার নাম *">
+<input id="phone" required placeholder="Mobile number (01XXXXXXXXX) *" inputmode="tel">
+<textarea id="addr" required placeholder="সম্পূর্ণ ঠিকানা *"></textarea>
+<select id="area" onchange="drawCart()"><option value="60">ঢাকার ভেতরে — Delivery ৳60</option><option value="120">ঢাকার বাইরে — Delivery ৳120</option></select>
+<select id="pay"><option>Cash on Delivery</option><option>bKash</option><option>Nagad</option><option>Bank / Card</option></select>
+<button class="wa">WhatsApp-এ Order পাঠান</button>
+<small style="color:#64748b">Order পাঠালে WhatsApp-এ সব তথ্য সাজিয়ে যাবে। Shop চাইলে একই order Google Sheet-এও auto রাখা যায়।</small>
+</form></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const P=[
+{id:1,name:'UltraBook Laptop 14" Core i5 / 16GB / 512GB SSD',cat:"Laptop",price:68500,old:74900,img:"gadget-laptop.jpg",spec:'14" FHD · Backlit Keyboard · 1.4kg',stock:8},
+{id:2,name:"Smartphone Pro 5G 8GB / 256GB",cat:"Phone",price:32990,old:36990,img:"gadget-phone.jpg",spec:'6.7" AMOLED · 108MP Camera · 5000mAh',stock:14},
+{id:3,name:"Wireless Headphone ANC Bluetooth",cat:"Audio",price:3490,old:4990,img:"gadget-headphone.jpg",spec:"Active Noise Cancel · 60h Battery",stock:25},
+{id:4,name:"Smartwatch AMOLED Calling Watch",cat:"Smartwatch",price:2790,old:3990,img:"gadget-watch.jpg",spec:"Bluetooth Call · SpO2 · IP68",stock:18},
+{id:5,name:"Mechanical Gaming Keyboard RGB",cat:"Accessories",price:2450,old:3200,img:"gadget-keyboard.jpg",spec:"Hot-swap Switch · Type-C",stock:20},
+{id:6,name:"Wireless Mouse Silent Click",cat:"Accessories",price:890,old:1290,img:"gadget-mouse.jpg",spec:"2.4GHz + Bluetooth · 1600 DPI",stock:40},
+{id:7,name:"Dual Band WiFi Router AC1200",cat:"Networking",price:2190,old:2790,img:"gadget-router.jpg",spec:"5GHz + 2.4GHz · 4 Antenna",stock:12},
+{id:8,name:"Portable Bluetooth Speaker 20W",cat:"Audio",price:1990,old:2890,img:"gadget-speaker.jpg",spec:"Deep Bass · 12h Playtime · IPX6",stock:16},
+{id:9,name:"True Wireless Earbuds ENC",cat:"Audio",price:1490,old:2190,img:"img-earbuds.jpg",spec:"ENC Mic · 36h Case · Fast Charge",stock:30}];
+let cat="সব",cart=JSON.parse(localStorage.getItem("techbazar-cart")||"{}");
+const cats=["সব",...new Set(P.map(p=>p.cat))],fmt=n=>"৳"+n.toLocaleString("en-IN");
+document.getElementById("cats").innerHTML=cats.map(c=>`<button onclick="setCat('${c}')">${c}<span>›</span></button>`).join("");
+document.getElementById("nav").innerHTML=cats.map(c=>`<button data-c="${c}" onclick="setCat('${c}')">${c}</button>`).join("");
+function setCat(c){cat=c;render();document.getElementById("shop").scrollIntoView({behavior:"smooth"})}
+function render(){const q=document.getElementById("q").value.trim().toLowerCase(),s=document.getElementById("sort").value;
+let list=P.filter(p=>(cat==="সব"||p.cat===cat)&&(!q||(p.name+" "+p.cat+" "+p.spec).toLowerCase().includes(q)));
+if(s==="low")list.sort((a,b)=>a.price-b.price);if(s==="high")list.sort((a,b)=>b.price-a.price);
+if(s==="off")list.sort((a,b)=>(1-b.price/b.old)-(1-a.price/a.old));
+document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.c===cat));
+document.getElementById("resultInfo").textContent=list.length+"টি product · Category: "+cat;
+document.getElementById("grid").innerHTML=list.length?list.map(p=>{const off=Math.round((1-p.price/p.old)*100);return `<article class="card"><div class="img"><span class="off">-${off}%</span><img src="${p.img}" alt="${p.name}" loading="lazy"></div><div class="body"><span class="cat">${p.cat}</span><h3>${p.name}</h3><div class="spec">${p.spec}</div><div class="stock ${p.stock<10?"low":""}">${p.stock<10?"⚠ মাত্র "+p.stock+"টি বাকি":"✓ In Stock"}</div><div class="price"><b>${fmt(p.price)}</b><s>${fmt(p.old)}</s></div><div class="actions"><button class="add" onclick="add(${p.id})">🛒 Add to Cart</button><button class="buy" onclick="add(${p.id});openCart()">Buy Now</button></div></div></article>`}).join(""):"<p>কোনো product পাওয়া যায়নি।</p>"}
+function save(){localStorage.setItem("techbazar-cart",JSON.stringify(cart));const n=Object.values(cart).reduce((a,b)=>a+b,0);document.getElementById("cc").textContent=n;document.getElementById("cc2").textContent=n}
+function add(id){cart[id]=(cart[id]||0)+1;save();toast("Cart-এ যোগ হয়েছে ✓")}
+function qty(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];save();drawCart()}
+function openCart(){drawCart();document.getElementById("drawer").classList.add("open")}
+function closeCart(){document.getElementById("drawer").classList.remove("open")}
+function drawCart(){const rows=Object.entries(cart).map(([id,q])=>({p:P.find(x=>x.id==id),q})).filter(x=>x.p);
+document.getElementById("items").innerHTML=rows.length?rows.map(({p,q})=>`<div class="item"><img src="${p.img}" alt=""><div><b>${p.name}</b><div>${fmt(p.price)} × ${q} = <b>${fmt(p.price*q)}</b></div><div class="qty"><button onclick="qty(${p.id},-1)">−</button>${q}<button onclick="qty(${p.id},1)">+</button></div></div><button class="close" onclick="qty(${p.id},-999)">✕</button></div>`).join(""):"<p>Cart খালি।</p>";
+const sub=rows.reduce((a,{p,q})=>a+p.price*q,0),del=rows.length?+document.getElementById("area").value:0;
+document.getElementById("totals").innerHTML=`Subtotal <b>${fmt(sub)}</b><br>Delivery <b>${fmt(del)}</b><br><span style="font-size:18px">সর্বমোট <b>${fmt(sub+del)}</b></span>`}
+function order(e){e.preventDefault();const rows=Object.entries(cart).map(([id,q])=>({p:P.find(x=>x.id==id),q})).filter(x=>x.p);
+if(!rows.length)return toast("আগে cart-এ product যোগ করুন");
+const phone=document.getElementById("phone").value.trim();
+if(!/^01[3-9]\d{8}$/.test(phone))return toast("সঠিক 11-digit mobile number দিন");
+const sub=rows.reduce((a,{p,q})=>a+p.price*q,0),del=+document.getElementById("area").value;
+const lines=rows.map(({p,q})=>`• ${p.name} × ${q} = ${fmt(p.price*q)}`).join("\n");
+const msg=`আসসালামু আলাইকুম, TechBazar থেকে order করতে চাই।\n\n${lines}\nSubtotal: ${fmt(sub)}\nDelivery: ${fmt(del)}\nসর্বমোট: ${fmt(sub+del)}\nPayment: ${document.getElementById("pay").value}\n\nনাম: ${document.getElementById("name").value}\nMobile: ${phone}\nঠিকানা: ${document.getElementById("addr").value}`;
+window.open("https://wa.me/8801323579979?text="+encodeURIComponent(msg),"_blank")}
+function toast(t){const el=document.getElementById("toast");el.textContent=t;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),2200)}
+document.getElementById("q").addEventListener("input",render);
+document.getElementById("drawer").addEventListener("click",e=>{if(e.target.id==="drawer")closeCart()});
+setInterval(()=>{const end=new Date();end.setHours(23,59,59,999);let d=Math.max(0,end-Date.now());
+const h=String(Math.floor(d/36e5)).padStart(2,"0"),m=String(Math.floor(d/6e4)%60).padStart(2,"0"),s=String(Math.floor(d/1e3)%60).padStart(2,"0");
+document.getElementById("timer").textContent=`${h}:${m}:${s}`},1000);
+render();save();
+</script></body></html>
